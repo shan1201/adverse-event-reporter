@@ -3,6 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.database import engine, Base
 from app.models import report
 from app.api import routes_extract
+from app.api import routes_report
 
 Base.metadata.create_all(bind=engine)
 
@@ -20,6 +21,7 @@ app.add_middleware(
 )
 
 app.include_router(routes_extract.router, prefix="/api", tags=["Extraction"])
+app.include_router(routes_report.router, prefix="/api", tags=["Reports"])
 
 @app.get("/")
 def root():
