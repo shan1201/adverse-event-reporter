@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "note": "Pt c/o IV pump alarming continuously. Pump model Baxter Sigma unable to deliver medication. Alarm showing occlusion downstream. Site reddened and swollen. Notified charge nurse. Pump removed from service.",
+    "labels": {
+      "device_name": "Baxter Sigma IV pump",
+      "event_type": "device malfunction",
+      "severity": "moderate",
+      "body_part": "IV site arm",
+      "event_date": null
+    }
+  },
+  {
+    "id": 2,
+    "note": "Patient found on floor at 0300. Call light out of reach. Bed alarm was off. Right hip pain on assessment. X-ray ordered. Reported to physician Dr. Patel. Fall risk bracelet not present.",
+    "labels": {
+      "device_name": "bed alarm",
+      "event_type": "patient fall",
+      "severity": "serious",
+      "body_part": "right hip",
+      "event_date": null
+    }
+  },
+  {
+    "id": 3,
+    "note": "Ventilator high pressure alarm triggered x3 in 1 hour. Puritan Bennett 840 vent. Patient desaturating to 88%. Suctioned airway, secretions cleared. SpO2 returned to 96%. Respiratory therapy notified.",
+    "labels": {
+      "device_name": "Puritan Bennett 840 ventilator",
+      "event_type": "device alarm",
+      "severity": "serious",
+      "body_part": "airway",
+      "event_date": null
+    }
+  },
+  {
+    "id": 4,
+    "note": "Wrong medication administered. Metoprolol 100mg given instead of Metoprolol 25mg. Patient BP dropped to 88/60. Physician notified immediately. Patient monitored q15min. Incident report filed.",
+    "labels": {
+      "device_name": null,
+      "event_type": "medication error",
+      "severity": "serious",
+      "body_part": null,
+      "event_date": null
+    }
+  },
+  {
+    "id": 5,
+    "note": "Infusion pump Alaris PC unit displaying air-in-line alarm. IV line inspected, small air bubble found near tubing connection. Line purged and restarted. No patient symptoms noted. Documented per protocol.",
+    "labels": {
+      "device_name": "Alaris PC infusion pump",
+      "event_type": "device alarm",
+      "severity": "minor",
+      "body_part": "IV line",
+      "event_date": null
+    }
+  },
+  {
+    "id": 6,
+    "note": "Patient self-extubated at 0415. Restraints were in place but patient able to reach ETT. Immediate reintubation required. Anesthesia called stat. O2 sat dropped to 82% before reintubation. ICU attending notified.",
+    "labels": {
+      "device_name": "endotracheal tube",
+      "event_type": "self-extubation",
+      "severity": "life-threatening",
+      "body_part": "airway",
+      "event_date": null
+    }
+  },
+  {
+    "id": 7,
+    "note": "Foley catheter balloon deflation failed during removal attempt. Urology consulted. Patient c/o pain 7/10 lower abdomen. Catheter removed successfully after bedside procedure. No bleeding noted.",
+    "labels": {
+      "device_name": "Foley catheter",
+      "event_type": "device malfunction",
+      "severity": "moderate",
+      "body_part": "lower abdomen",
+      "event_date": null
+    }
+  },
+  {
+    "id": 8,
+    "note": "Patient cardiac monitor showing lead-off alarm repeatedly. Leads reattached x3 during shift. Skin integrity compromised under electrode pads. Dermatology notified. Electrodes repositioned to alternate sites.",
+    "labels": {
+      "device_name": "cardiac monitor",
+      "event_type": "device malfunction",
+      "severity": "minor",
+      "body_part": "chest skin",
+      "event_date": null
+    }
+  },
+  {
+    "id": 9,
+    "note": "Nasogastric tube displaced during patient repositioning. Tube found coiled in posterior pharynx on assessment. Feeding stopped immediately. CXR ordered to confirm placement before restarting feeds. No aspiration symptoms.",
+    "labels": {
+      "device_name": "nasogastric tube",
+      "event_type": "device displacement",
+      "severity": "serious",
+      "body_part": "pharynx",
+      "event_date": null
+    }
+  },
+  {
+    "id": 10,
+    "note": "Insulin pump occlusion alarm. Medtronic MiniMed 670G. Patient blood glucose risen to 380 mg/dL. Pump site inspected, kinked cannula found. New site placed on left abdomen. Correction dose given per sliding scale.",
+    "labels": {
+      "device_name": "Medtronic MiniMed 670G insulin pump",
+      "event_type": "device malfunction",
+      "severity": "moderate",
+      "body_part": "abdomen",
+      "event_date": null
+    }
+  },
+  {
+    "id": 11,
+    "note": "Patient burned by warming blanket. Bair Hugger set to high setting. Redness and blistering noted on lower back after 2hr use. Wound care nurse notified. Ice pack applied. Incident documented.",
+    "labels": {
+      "device_name": "Bair Hugger warming blanket",
+      "event_type": "patient injury",
+      "severity": "serious",
+      "body_part": "lower back",
+      "event_date": null
+    }
+  },
+  {
+    "id": 12,
+    "note": "Defibrillator failed to charge during code blue. Zoll R Series device. Backup defibrillator retrieved from crash cart. Patient resuscitated successfully with backup unit. Failed device tagged and sent to biomedical engineering.",
+    "labels": {
+      "device_name": "Zoll R Series defibrillator",
+      "event_type": "device failure",
+      "severity": "life-threatening",
+      "body_part": null,
+      "event_date": null
+    }
+  },
+  {
+    "id": 13,
+    "note": "Central line dressing found saturated with blood on morning rounds. Line insertion site oozing. Dressing changed using sterile technique. Pressure held x10 min. Coagulation labs ordered. Attending notified.",
+    "labels": {
+      "device_name": "central line",
+      "event_type": "device complication",
+      "severity": "moderate",
+      "body_part": "insertion site",
+      "event_date": null
+    }
+  },
+  {
+    "id": 14,
+    "note": "Pulse oximeter reading 60% on room air but patient alert and pink with no distress. Probe repositioned x2, reading still inconsistent. New probe applied to alternate finger. Reading normalized to 97%. Equipment failure suspected.",
+    "labels": {
+      "device_name": "pulse oximeter",
+      "event_type": "device malfunction",
+      "severity": "minor",
+      "body_part": "finger",
+      "event_date": null
+    }
+  },
+  {
+    "id": 15,
+    "note": "PCA pump delivering continuous basal rate when programmed for demand only. Hospira LifeCare PCA. Patient over-sedated, RASS score -3. Naloxone administered 0.4mg IV. Pump programming verified and corrected. Patient recovered.",
+    "labels": {
+      "device_name": "Hospira LifeCare PCA pump",
+      "event_type": "device malfunction",
+      "severity": "life-threatening",
+      "body_part": null,
+      "event_date": null
+    }
+  }
+]
